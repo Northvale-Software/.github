@@ -1,12 +1,25 @@
-## Hi there 👋
+# Northvale Software 👋
 
-<!--
+欢迎来到 **Northvale Software** 的 GitHub 主页。
 
-**Here are some ideas to get you started:**
+我们专注于设计和构建可靠、实用的软件，持续探索更高效、更开放的工程实践。
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+## 关于我们
+
+- 以简洁、可维护和高质量的代码为目标
+- 重视开发体验、技术协作与持续改进
+- 欢迎使用、反馈和参与共建我们的开源项目
+
+## 参与贡献
+
+欢迎通过以下方式参与：
+
+- 提交 Issue，反馈问题或建议新功能
+- 发起 Pull Request，分享改进和修复
+- 阅读项目文档，并提出文档优化建议
+
+提交贡献前，请查看各项目仓库中的贡献指南和行为准则。
+
+## 开始探索
+
+欢迎浏览我们的仓库，了解更多项目与资源。
