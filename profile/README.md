@@ -4,4 +4,4 @@
 
 我们专注于设计和构建可靠、实用的软件，持续探索更高效、更开放的工程实践。
 
-[![Northvale Software](https://example.com/logo.png)](https://github.com/Northvale-Software)
+[![Northvale Software](banner.jpg)](https://github.com/Northvale-Software)
